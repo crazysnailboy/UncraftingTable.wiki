@@ -63,6 +63,11 @@ Blocking an item will prevent the Uncrafting Table from processing any recipes w
 mods.UncraftingTable.items.blockUncrafting(recipe output);
 ```
 
+Here is an example which prevents the uncrafting of Spawn Eggs:
+```
+mods.UncraftingTable.items.blockUncrafting(<minecraft:spawn_egg>);
+```
+
 #### Blocking Ingredients
 
 Blocking an ingredient will prevent the Uncrafting Table from processing any recipes where the specified ingredient forms part of the recipe.
@@ -71,10 +76,20 @@ Blocking an ingredient will prevent the Uncrafting Table from processing any rec
 mods.UncraftingTable.items.blockIngredient(recipe ingredient);
 ```
 
+Here is an example which prevents the uncrafting of any recipes containing cocoa beans:
+```
+mods.UncraftingTable.items.blockIngredient(<minecraft:dye:3>);
+```
+
 #### Removing Ingredients
 
 Removing an ingredient will allow the Uncrafting Table to process the recipe, but will result in the specified ingredient being removed from the output result.
 
 ```
 mods.UncraftingTable.items.removeIngredient(recipe ingredient);
+```
+
+Here is an example which removes the Nether Star from the Beacon recipe, returning only Glass and Obsidian:
+```
+mods.UncraftingTable.items.removeIngredient(<minecraft:nether_star>);
 ```
