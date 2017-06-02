@@ -1,3 +1,7 @@
+The Uncrafting Table supports the mod [CraftTweaker](https://mods.curse.com/mc-mods/minecraft/239197-crafttweaker), which lets you manipulate the recipes in a Minecraft game. Adding and removing "uncrafting recipes" lets you do a number of things: Arrange to "uncraft" items that aren't actually craftable (e.g. saddles); prevent certain items from being uncrafted (magical seeds, cooked food); prevent certain ingredients from being recovered (anything from cocoa beans to nether stars); control the return from an item with multiple recipes. 
+
+CraftTweaker scripts are text files with a .zs extension, which are placed in a "scripts" directory, which in turn can be created in either your Minecraft profile directory, or the savegame's directory (or both, for that matter). More info on CraftTweaker scripts is [here](http://minetweaker3.powerofbytes.com/wiki/Main_Page#Tutorials_.281.7.X.29) on their wiki.
+
 **Adding and Blocking Recipes**
 
 [Adding Recipes](#adding-recipes)
