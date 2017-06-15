@@ -13,7 +13,8 @@
 [Version 1.8](#version-18-for-minecraft-112---june-2017)
 
 #### Version 1.8 for Minecraft 1.12 - June 2017
-- Functionally equivalent to [version 1.4.3](#version-143-for-minecraft-1710---december-2016)
+- Functionally equivalent to [version 1.4.4](#version-144-for-minecraft-1710---may-2017)
+- Lacking support for Applied Energistics, IC2 and Mekanism recipes due to those mods not being available for Minecraft 1.12
 - Disabled achievements due to their removal from Minecraft 1.12
 - Uses Forge version update mechanism
 
