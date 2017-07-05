@@ -22,9 +22,18 @@
 
 ### Minecraft 1.11.x
 
+[Version 1.7.3](#version-173-for-minecraft-1112---july-2017)<br />
 [Version 1.7.2](#version-172-for-minecraft-1112---may-2017)<br />
 [Version 1.7.1](#version-171-for-minecraft-111--1112---may-2017)<br />
 [Version 1.7](#version-17-for-minecraft-111---december-2016)
+
+#### Version 1.7.3 for Minecraft 1.11.2 - July 2017
+
+##### New Features
+ - Added CraftTweaker scripting support
+ - Added ability to uncraft items which can't be crafted (e.g. horse armour)
+ - Added Mekanism support
+ - Added support for Thermal Dynamics covers
 
 #### Version 1.7.2 for Minecraft 1.11.2 - May 2017
 - Fixed incompatibility with Tinker's Construct
