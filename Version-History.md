@@ -45,11 +45,21 @@
 
 ### Minecraft 1.10.x
 
+[Version 1.6.3](#version-163-for-minecraft-1102---july-2017)<br />
 [Version 1.6.2](#version-162-for-minecraft-1102---may-2017)<br />
 [Version 1.6.1](#version-161-for-minecraft-1102---may-2017)<br />
 [Version 1.6](#version-16-for-minecraft-1102---december-2016)
 
+#### Version 1.6.3 for Minecraft 1.10.2 - July 2017
+
+##### New Features
+ - Added CraftTweaker scripting support
+ - Added ability to uncraft items which can't be crafted (e.g. horse armour)
+ - Added support for Thermal Dynamics covers
+
 #### Version 1.6.2 for Minecraft 1.10.2 - May 2017
+
+##### Bug Fixes
 - Fixed incompatibility with Tinker's Construct
 
 #### Version 1.6.1 for Minecraft 1.10.2 - May 2017
