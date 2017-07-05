@@ -101,11 +101,19 @@
 
 _Version 1.4 was the final version by jglrxavpok. Version 1.4.1 was created by Jordy141._
 
+[Version 1.4.5](#version-145-for-minecraft-1710--july-2017)<br />
 [Version 1.4.4](#version-144-for-minecraft-1710---may-2017)<br />
 [Version 1.4.3](#version-143-for-minecraft-1710---december-2016)<br />
 [Version 1.4.2](#version-142-for-minecraft-1710---december-2016)<br />
 [Version 1.4.1](#version-141-for-minecraft-1710---may-2015)<br />
 [Version 1.4](#version-14-for-minecraft-172---february-2014)<br />
+
+
+#### Version 1.4.5 for Minecraft 1.7.10 - July 2017
+
+##### Bug Fixes
+- Fixed crash caused by uncrafting Applied Energistics 2 items
+
 
 #### Version 1.4.4 for Minecraft 1.7.10 - May 2017
 
