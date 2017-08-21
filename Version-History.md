@@ -10,22 +10,32 @@
 
 ### Minecraft 1.12.x
 
-[Version 1.8](#version-18-for-minecraft-112---june-2017)
+[Version 1.8-beta5](#version-18-for-minecraft-112--1121---august-2017)
 
-#### Version 1.8 for Minecraft 1.12 - June 2017
-- Functionally equivalent to [version 1.4.4](#version-144-for-minecraft-1710---may-2017)
-- Lacking support for Applied Energistics, IC2 and Mekanism recipes due to those mods not being available for Minecraft 1.12
+#### Version 1.8-beta5 for Minecraft 1.12 / 1.12.1 - August 2017
+- Functionally equivalent to [version 1.7.4](#version-174-for-minecraft-1112---august-2017)
 - Disabled achievements due to their removal from Minecraft 1.12
-- Uses Forge version update mechanism
 
 <br />
 
 ### Minecraft 1.11.x
 
+[Version 1.7.4](#version-174-for-minecraft-1112---august-2017)<br />
 [Version 1.7.3](#version-173-for-minecraft-1112---july-2017)<br />
 [Version 1.7.2](#version-172-for-minecraft-1112---may-2017)<br />
 [Version 1.7.1](#version-171-for-minecraft-111--1112---may-2017)<br />
 [Version 1.7](#version-17-for-minecraft-111---december-2016)
+
+#### Version 1.7.4 for Minecraft 1.11.2 - August 2017
+
+##### New Features
+- Added support for Applied Llamagistics
+
+##### Bug Fixes
+- Fixed bug causing a game crash when using alternative uncrafting method
+- Fixed uncrafting slot not fully clearing when replacing an item with one of the same type
+- Fixed uncrafting message not clearing when shift-clicking from output grid
+
 
 #### Version 1.7.3 for Minecraft 1.11.2 - July 2017
 
@@ -54,10 +64,20 @@
 
 ### Minecraft 1.10.x
 
+[Version 1.6.4](#version-164-for-minecraft-1102---august-2017)<br />
 [Version 1.6.3](#version-163-for-minecraft-1102---july-2017)<br />
 [Version 1.6.2](#version-162-for-minecraft-1102---may-2017)<br />
 [Version 1.6.1](#version-161-for-minecraft-1102---may-2017)<br />
 [Version 1.6](#version-16-for-minecraft-1102---december-2016)
+
+
+#### Version 1.6.4 for Minecraft 1.10.2 - August 2017
+
+##### Bug Fixes
+- Fixed bug causing a game crash when using alternative uncrafting method
+- Fixed uncrafting slot not fully clearing when replacing an item with one of the same type
+- Fixed uncrafting message not clearing when shift-clicking from output grid
+
 
 #### Version 1.6.3 for Minecraft 1.10.2 - July 2017
 
@@ -120,12 +140,21 @@
 
 _Version 1.4 was the final version by jglrxavpok. Version 1.4.1 was created by Jordy141._
 
+[Version 1.4.6](#version-146-for-minecraft-1710--august-2017)<br />
 [Version 1.4.5](#version-145-for-minecraft-1710--july-2017)<br />
 [Version 1.4.4](#version-144-for-minecraft-1710---may-2017)<br />
 [Version 1.4.3](#version-143-for-minecraft-1710---december-2016)<br />
 [Version 1.4.2](#version-142-for-minecraft-1710---december-2016)<br />
 [Version 1.4.1](#version-141-for-minecraft-1710---may-2015)<br />
 [Version 1.4](#version-14-for-minecraft-172---february-2014)<br />
+
+
+#### Version 1.4.6 for Minecraft 1.7.10 - August 2017
+
+##### Bug Fixes
+- Fixed bug causing a game crash when using alternative uncrafting method
+- Fixed uncrafting slot not fully clearing when replacing an item with one of the same type
+- Fixed uncrafting message not clearing when shift-clicking from output grid
 
 
 #### Version 1.4.5 for Minecraft 1.7.10 - July 2017
